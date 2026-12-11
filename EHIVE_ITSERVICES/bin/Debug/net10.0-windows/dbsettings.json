@@ -1,0 +1,7 @@
+{
+  "Server": "localhost",
+  "Port": 3307,
+  "Database": "inventory_db",
+  "UserId": "root",
+  "Password": "macmac321123"
+}
